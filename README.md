@@ -87,6 +87,14 @@ Pebble app only lets that package talk to the watchapp.
 | `tools/device_matrix.sh` | hardware matrix against the real Ultrasonic, state restored |
 | `BUILD-NOTES.md` | what was verified and how, what was not, and why |
 
+## Support
+
+If this work is useful to you, donations are gratefully accepted.
+They are voluntary, unlock nothing, and go to this repository's maintainers (PiSCES).
+
+- Bitcoin: `bc1q4a3lqcg87rvw7vxulausdqhhuwkwwa6w6v4mxx`
+- VitaDB profile: [PiSCES](https://www.rinnegatamante.eu/vitadb/#/user/PiSCES)
+
 ## Licence
 
 Copyright (c) 2026 PiSCES.
