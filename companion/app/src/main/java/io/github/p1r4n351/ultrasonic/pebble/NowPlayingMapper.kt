@@ -1,5 +1,5 @@
 // Copyright (c) 2026 PiSCES.
-// SPDX-License-Identifier: MPL-2.0
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 package io.github.p1r4n351.ultrasonic.pebble
 
 /** Plain copy of the player fields the watch needs, so the mapping is testable off-device. */

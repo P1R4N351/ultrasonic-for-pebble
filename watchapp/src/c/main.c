@@ -1,6 +1,6 @@
 // Ultrasonic for Pebble — watch side.
 // Copyright (c) 2026 PiSCES.
-// SPDX-License-Identifier: MPL-2.0
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 //
 // P10 RELAXATIONS: rule 9 — SDK callbacks are function pointers by API design;
 // rule 3 — Pebble windows allocate their layers on load, bounded by MAX_DEPTH + 2.

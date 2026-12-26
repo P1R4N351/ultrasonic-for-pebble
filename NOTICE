@@ -1,6 +1,11 @@
 Ultrasonic for Pebble
 Copyright (c) 2026 PiSCES.
 
+Required Notice: Copyright (c) 2026 PiSCES (https://github.com/P1R4N351/ultrasonic-for-pebble)
+
+Code is licensed under the PolyForm Noncommercial License 1.0.0; see LICENSE.
+Documentation is licensed under CC BY-NC-SA 4.0.
+
 This product includes software developed as part of PiSCES.
 
 This project interoperates with:
@@ -8,7 +13,9 @@ This project interoperates with:
   Ultrasonic (org.moire.ultrasonic)
     https://ultrasonic.gitlab.io/
     Open-source Android client for Subsonic/Navidrome servers.
-    GPL-3.0.
+    GPL-3.0. The media-id names in UltrasonicIds.kt and the command names in
+    UltrasonicBridge.kt are Ultrasonic's own interface identifiers, used only
+    so that the two apps can talk. No rights in them are claimed here.
 
   PebbleKit Android 2 (io.rebble.pebblekit2)
     https://github.com/pebble-dev/PebbleKitAndroid2
